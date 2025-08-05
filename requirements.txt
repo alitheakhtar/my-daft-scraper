@@ -1,0 +1,8 @@
+playwright
+beautifulsoup4
+requests
+ratelimiter
+pyairtable
+rich
+pytest
+python-dotenv
